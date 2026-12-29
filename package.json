@@ -1,0 +1,58 @@
+{
+  "name": "@miorin/vitrine-shots",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "description": "Zero-dependency headless Chrome CDP page driver, DOM crop and background isolation, rounded vitrine card staging, light/dark witness pair checks, and atomic candidate output staging.",
+  "keywords": [
+    "screenshots",
+    "cdp",
+    "chrome",
+    "dom",
+    "visual-testing",
+    "vitrine",
+    "typescript"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh.md",
+    "DESIGN.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mts",
+    "prepare": "npm run build 1>&2",
+    "typecheck": "tsc -p tsconfig.json",
+    "test:unit": "node --test test/*.test.mts",
+    "test": "npm run build && npm run test:unit",
+    "check": "npm run build && npm run typecheck && npm run test:unit && node scripts/build.mts --check"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "5.7.3"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miorin-chan/vitrine-shots.git"
+  },
+  "homepage": "https://github.com/miorin-chan/vitrine-shots#readme",
+  "bugs": {
+    "url": "https://github.com/miorin-chan/vitrine-shots/issues"
+  }
+}
