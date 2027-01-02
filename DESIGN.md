@@ -41,4 +41,4 @@
 | 展示卡片合成与主题定制 | `stageHtml` 与 `StageComposer` 输出透明圆角细描边卡片，默认色与 `@miorin/dsh-plugin-shots` 既有风格一致，并支持通过参数覆写圆角、画布色与边框色。 |
 | 同源配对拦截 | `assertPair` 放行相同 `witness` / 相同尺寸 / 不同像素的明暗对，并在 `witness` 不一致、尺寸不一致或哈希相同时抛出断言错误。 |
 | 暂存与原子写回 | `createPendingRun`、`scanPngDirectory` 与 `commitStagedRun` 在 `.pending-*` 中完成扫描与校验，按需拷贝至目标 `outDir` 并将暂存目录原子重命名为带 `run.json` 的运行目录。 |
-| 零耦合纯净库 | `npm run check`、`npm pack --dry-run` 与工作区 `sync-packages.mts --check` 全绿，且打包产物不含 `bin` 或 DSH 专属模块。 |
+| 零耦合纯净库 | `pnpm run check`、`pnpm pack --dry-run` 与工作区 `sync-packages.mts --check` 全绿，且打包产物不含 `bin` 或 DSH 专属模块。 |

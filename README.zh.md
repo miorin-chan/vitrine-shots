@@ -28,5 +28,5 @@
 
 ```sh
 pnpm install --frozen-lockfile --ignore-scripts
-npm run check
+pnpm run check
 ```

@@ -28,5 +28,5 @@ See [DESIGN.md](DESIGN.md) (Chinese) for architecture boundaries, invariants, an
 
 ```sh
 pnpm install --frozen-lockfile --ignore-scripts
-npm run check
+pnpm run check
 ```
